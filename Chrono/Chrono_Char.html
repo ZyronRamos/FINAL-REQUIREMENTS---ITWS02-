@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+	<html>
+		<head>
+			<title>Chrono</title>
+			<link rel="Stylesheet" href="Chrono.css">
+		</head>
+		<body class="BodyBG">
+			<h2 class="No">The Chrono</h2>
+			<fieldset id="Char_Img_FS">
+				<legend class="L"><h2 class="L">Select A Character</h2></legend>
+				<select id="C" name="Characters">
+					<option value="Sateriasis">Sateriasis Venomania</option>
+					<option value="Banica">Banica Conchita</option>
+					<option value="Riliane">Riliane Lucifen D'autriche</option>
+					<option value="Allen">Allen Avadonia</option>
+					<option value="Margarita">Margarita Blankenheim</option>
+					<option value="Kayo">Kayo Sudou</option>
+					<option value="Gallerian">Gallerian Marlon</option>
+					<option value="Nemesis">Nemesis Sudou</option>
+					<option value="MA">MA</option>
+					<option value="Gammon">Gammon Octo</option>
+				</select>
+				<br><br>
+				<div class="Pic">
+				<img src="resources\image\Sateriasis.png" id="SV" class="Char_Img">
+				<img src="resources\image\Banica.png" id="BC" class="Char_Img">
+				<img src="resources\image\Riliane.png" id="RLD" class="Char_Img">
+				<img src="resources\image\Allen.png" id="AA" class="Char_Img">
+				<img src="resources\image\Margarita.png" id="MB" class="Char_Img">
+				<img src="resources\image\Kayo.png" id="KS" class="Char_Img">
+				<img src="resources\image\Gallerian.png" id="GM" class="Char_Img">
+				<img src="resources\image\Nemesis.png" id="NS" class="Char_Img">
+				<img src="resources\image\MA.png" id="M_A" class="Char_Img">
+				<img src="resources\image\Gammon.png" id="GO" class="Char_Img">
+				</div>
+				<br>
+				<div class="Pic">
+					<div id="T">
+						<button id="Z"><b>Select</b></button>
+					</div><br>
+					<label for="Char">Selected Character: </label><br>
+					<input type="textbox" id="X" name="Char" placeholder="Selected Character" readonly><br>
+					<button id="L_O"><b>Log Out</b></button>
+				</div>
+			</fieldset>
+			
+			<script src="ChronoChar.js"></script>
+			<script src="Fight.js"></script>
+		</body>
+	</html>

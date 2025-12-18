@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Chrono</title>
+		<style>
+			.BodyBG {
+				 margin: 0;
+				padding: 0;
+				height: 100vh;
+				width: 100vw;
+			
+				background-image: url("EC.png");
+				background-size: cover;
+				background-position: center;
+				background-repeat: no-repeat;
+				text-align: center;
+				}
+			.FS_Z {
+				display: flex;
+				justify-content: center;
+				}
+			.FS_Z fieldset {
+				text-align: center;
+				width: 500px;
+				height: 500px;
+				border: none;
+				}
+			.PlayS {
+				width: 400px;
+				height: 30px;
+				background-color: green;
+				}
+			.PlayR {
+				width: 400px;
+				height: 30px;
+				background-color: yellow;
+				}
+			.Log {
+				color: black;
+				text-shadow:
+				1px 1px 0 white,
+				-1px 1px 0 white,
+				1px -1px 0 white,
+				-1px -1px 0 white;
+			}
+		</style>
+	</head>
+	<body class="BodyBG">
+		<div class="FS_Z">
+			<fieldset class="TitleS">
+				<br><br><br><br><br>
+				<h1 class="Log">Login To Play</h1>
+				<br><br><br><br><br><br><br><br><br><br><br><br><br>
+				<Button class="PlayR" id="Reg">Register</button><br><br>
+				<Button class="PlayS" id="SignIn">SignIn</button>
+			</fieldset>
+		</div>
+		
+		
+		<script>
+		const RegBtn = document.getElementById("Reg")
+		const SignInBtn = document.getElementById("SignIn");
+	
+		RegBtn.onclick = function() {
+			window.location.href = "Register.html";
+		};
+
+
+		SignInBtn.onclick = function() {
+			window.location.href = "LogIn.html";
+		}
+		</script>
+	</body>
+</html>

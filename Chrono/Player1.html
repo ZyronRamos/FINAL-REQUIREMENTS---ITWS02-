@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+	<html>
+		<head>
+			<title>Chrono</title>
+			<link rel="Stylesheet" href="Chrono.css">
+		</head>
+		<body>
+		<fieldset class="E_BG">
+			<div>
+				<img src="resources/image/null.png" id="ECP" class="EChar_Profile">
+				<p class="P_info" id="Ename">NAME: null</p>
+				<p class="P_info" id="SinV">SIN VESSEL: null</p>
+				<p class="P_info">
+				<label for="HP_Val">Enemy MP: </label>
+				<input type="box" id="E_MP" name="MP_Val" value="null" readonly>
+				</p>
+				</div>
+				<br><br>
+				<div>
+				<img src="resources/image/null.png" id="SV" class="EChar_Profile">
+				<p class="P_info" id="ESpecial">Special Move: null</p>
+				<p class="P_info" id="EA1">Attack_1: null</p>
+				<p class="P_info" id="EA2">Attack_2: null</p>
+				<p class="P_info"id= "EA3">Attack_3: null</p>
+			</div>
+		</fieldset>
+			<label for="HP_ValE">Enemy HP: </label>
+			<input type="box" id="HPE" name="HP_ValE" value="null" readonly><br>
+			<hr class="Game_Line">
+			<label for="HP_ValP">Player HP: </label>
+			<input type="box" id="HPP" name="HP_ValP" value="100" readonly><br>
+		<fieldset class="P_BG">
+			<div>
+				<img src="resources\image\null.png" id="CharProfile" class="Char_Profile">
+				<p class="P_info" id="PName">NAME: Null</p>
+				<p class="P_info" id="SinName">SIN VESSEL: Null</p>
+				<p class="P_info">
+				<label for="HP_Val">Player MP: </label>
+				<input type="box" id="P_MP" name="MP_Val" value="100" readonly>
+				</p>
+			</div>
+				<br><br>
+				<div>
+				<img src="resources\image\VenomSword.png" id="Vessel" class="Char_Profile">
+				<p class="P_info" id="Special"><button id="A" value="30">Attack</button> Special Move: Null</p>
+				<p class="P_info" id="PA1"><button id="A1" value="25">Attack</button> Attack_1: Null</p>
+				<p class="P_info" id="PA2"><button id="A2" value="10">Attack</button> Attack_2: Null</p>
+				<p class="P_info" id="PA3"><button id="A3" value="5">Attack</button>Attack_3: Null</p>
+			</div>
+		</fieldset>
+				<p class="P_info2"><button id="ZZ">Select Opponent</button></p>
+			<script src="Fight.js"></script>
+			<script src="Chrono_Main.js"></script>
+		</body>
+	</html>

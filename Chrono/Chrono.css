@@ -1,0 +1,166 @@
+Body {
+		text-align: center;
+	}
+#Char_Img_FS {
+	background-color: lightgray;
+	border-radius: 10px;
+	border-color: Black;
+	width: 50%;
+	padding: none;
+	margin: 0 auto;
+}
+#C {
+	width: 100%;
+}
+
+#Z {
+	width: 50%;
+	height: 15%;
+	background-color: lightblue;
+}
+#Z:hover {background-color: skyblue;}
+#X {
+	width: 50%;
+	padding-top: 2%;
+	padding-bottom: 2%;
+	text-align: center;
+	font-family: Arial Black;
+}
+#Start_Game {
+	height: 50px;
+	width: 100px;
+	background-color: lightblue;
+	margin: 0 auto;
+}
+#Start_Game:hover {background-color: skyblue;}
+
+#Exit_Game {
+	height: 50px;
+	width: 100px;
+	background-color: Red;
+	margin: 0 auto;
+}
+#Exit_Game:hover {background-color: darkred;}
+#HPP {
+	margin:0 auto;
+	height: 20px;
+	text-align: center;
+	width: 50px;
+	border: none;
+	background-color: lightgray;
+}
+	
+#HPE {
+	margin:0 auto;
+	height: 20px;
+	text-align: center;
+	width: 50px;
+	border: none;
+	background-color: lightgray;
+}
+#P_MP {
+	margin:0 auto;
+	height: 20px;
+	text-align: left;
+	width: 50px;
+	border: none;
+	background-color: lightblue;
+}
+#E_MP {
+	margin:0 auto;
+	height: 20px;
+	text-align: left;
+	width: 50px;
+	border: none;
+	background-color: Pink;
+}
+#ZZ, #ExitB {
+	width: 25%;
+	height: 15%;
+	background-color: lightblue;
+}
+#ZZ, #ExitB:hover {background-color: skyblue;}
+
+#ZZZ, #ExitB {
+	width: 25%;
+	height: 15%;
+	background-color: lightblue;
+}
+#ZZZ, #ExitB:hover {background-color: skyblue;}
+
+#L_O {
+	width: 50%;
+	height: 15%;
+	background-color: red;
+}
+#L_O:hover {background-color: #ff2400;}
+
+.Game_UI {
+	height: 600px;
+	width: 1000px;
+	border: none
+}
+.Char_Img {
+	border-radius: 20px;
+	width: 18%;
+	align-items: center;
+	border: 5px solid white;
+	transition: border 0.3s ease;
+}
+.L {
+	text-align: center;
+	margin-top: 0px;
+	margin-bottom: 0px;
+}
+.Pic {
+	text-align: center;
+}
+
+.P_BG {background-color: lightblue;}
+.E_BG {background-color: pink;}
+
+.Char_Profile {
+	border: 2px solid black;
+	border-radius: 20px;
+	width: 15%;
+	float: left;
+}
+.P_info {
+	margin: 1px;
+	padding-left: 10px;
+	text-align: left;
+	}
+.P_info2 {
+	margin: 1px;
+	padding-left: 10px;
+	text-align: center;
+	}
+.Game_Line {
+	border: 2px solid black;
+}
+.EChar_Profile {
+	border: 2px solid black;
+	border-radius: 20px;
+	width: 15%;
+	float: left;
+}
+.BodyBG {
+	background-image: url("BG.png");
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-position: center;
+}
+
+
+//Advanced Stuff
+
+.PlayerPOV {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.PlayerPOV iframe {
+    width: 100%;
+    height: 560px;
+}

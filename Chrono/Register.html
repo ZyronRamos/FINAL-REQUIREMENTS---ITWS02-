@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Chrono</title>
+		<style>
+			.Register {
+				text-align: center;
+				display: flex;
+				justify-content: center;
+			}
+			.Register fieldset {
+				text-align: center;
+				width: 500px;
+				height: 500px;
+				border: none;
+			}
+			Body {
+				 margin: 0;
+				padding: 0;
+				height: 100vh;
+				width: 100vw;
+			
+				background-image: url("EC.png");
+				background-size: cover;
+				background-position: center;
+				background-repeat: no-repeat;
+				text-align: center;
+				}
+			.RegBG {
+				width: 300px;
+			
+			}
+			.BG {
+				background-color: gray;
+				text-align: center;
+				height: 100px;
+				width: 400px;
+				border: solid black 2px;
+			}
+			#RegisterAccount {
+				background-color: green;
+			}
+			#Exit {background-color: red;}
+		</style>
+	</head>
+	<body>
+		<div class="Register">
+			<fieldset class="RegBG">
+				<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+				<div class="BG">
+					<label for="UserName">Enter User Name: </label><br>
+					<input id="UserName" type="text" placeholder="User Name"><br>
+					<label for="Password">Enter Password  : </label><br>
+					<input id="Password" type="password" placeholder="Password"><br>
+					<button id="RegisterAccount" type="button">Register</button>
+					<button id="Exit" type="button">Exit</button>
+				</div>
+			</fieldset>
+		</div>
+		
+		<script>
+			const RegisterBtn = document.getElementById("RegisterAccount")
+			const UserName = document.getElementById("UserName");
+			const Password = document.getElementById("Password");
+			const Exit = document.getElementById("Exit");
+
+
+			RegisterBtn.onclick = function() {
+			let UN = UserName.value;
+			let PW = Password.value;
+			
+			if (UN.trim() == "") {
+			alert("User Name Can't Be Empty");
+			return;
+			}
+			else if (PW.trim() == "") {
+			alert("Password Can't Be Empty");
+			return;
+			}
+			
+			localStorage.setItem("UserNameReg", UN);
+			localStorage.setItem("PasswordReg", PW);
+			alert("Register Successfully!");
+			window.location.href = "index.html";
+			};
+			
+			Exit.onclick = function() {window.location.href = "index.html";};
+		</script>
+	</body>
+</html>

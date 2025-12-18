@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Chrono</title>
+		<style>
+			.LogIn {
+				text-align: center;
+				display: flex;
+				justify-content: center;
+			}
+			.LogIn fieldset {
+				text-align: center;
+				width: 500px;
+				height: 500px;
+				border: none;
+			}
+			Body {
+				 margin: 0;
+				padding: 0;
+				height: 100vh;
+				width: 100vw;
+			
+				background-image: url("EC.png");
+				background-size: cover;
+				background-position: center;
+				background-repeat: no-repeat;
+				text-align: center;
+				}
+			.LogBG {
+				width: 300px;
+			
+			}
+			.BG {
+				background-color: gray;
+				text-align: center;
+				height: 100px;
+				width: 400px;
+				border: solid black 2px;
+			}
+			#LogAccount {
+				background-color: green;
+			}
+			#Exit {background-color: red;}
+		</style>
+	</head>
+	<body>
+		<div class="LogIn">
+			<fieldset class="LogBG">
+				<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+				<div class="BG">
+					<label for="UserName">Enter User Name: </label><br>
+					<input id="UserName" type="text" placeholder="User Name"><br>
+					<label for="Password">Enter Password  : </label><br>
+					<input id="Password" type="password" placeholder="Password"><br>
+					<button id="LogAccount" type="button">LogIn</button>
+					<button id="Exit" type="button">Exit</button>
+				</div>
+			</fieldset>
+		</div>
+		
+		<script>
+			const LogInBtn = document.getElementById("LogAccount")
+			const UserName = document.getElementById("UserName");
+			const Password = document.getElementById("Password");
+			const Exit = document.getElementById("Exit");
+
+			LogInBtn.onclick = function() {
+			let RegisteredUserName = localStorage.getItem("UserNameReg");
+			let RegisteredPassword = localStorage.getItem("PasswordReg");
+			let UN = UserName.value;
+			let PW = Password.value;
+			
+			if (UN !== RegisteredUserName) {
+			alert("User Name Incorrect");
+			return;
+			}
+			else if (PW !== RegisteredPassword) {
+			alert("Password Incorrect");
+			return;
+			}
+			else if (UN == RegisteredUserName && PW == RegisteredPassword ) {
+			alert("Logged In Successfully!");
+			alert("Welcome "+RegisteredUserName+"!")
+			window.location.href = "Chrono_Char.html";
+			}
+			};
+			
+			Exit.onclick = function() {window.location.href = "index.html";}
+		</script>
+	</body>
+</html>
